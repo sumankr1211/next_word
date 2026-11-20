@@ -11,7 +11,9 @@ def train_mysql_txt(file):
     global prev_word
     global current_word
     for i in words:
-        current_word = i 
+        current_word = i
+        if len(current_word) > 30:
+            continue
         learn.insert_word(prev_word ,current_word)
         prev_word = current_word    
     print("completed training data on current file")

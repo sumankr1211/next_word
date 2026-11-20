@@ -4,9 +4,9 @@ import mysql.connector
 from mysql.connector import Error
 
 config={
-    'user'     : 'user' ,
-    'password' : 'pswd' ,
-    'host'     : 'localhost/ip' ,
+    'user'     : 'suman' ,
+    'password' : '11223344' ,
+    'host'     : 'localhost' ,
     'database' : 'prediction_database'
 }
 

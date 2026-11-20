@@ -33,11 +33,11 @@ def init_table():
     
     db_init.my_cursor.execute(create_table_query1)
     result = db_init.my_cursor.fetchall()
-    print(f"result from initing table 1 : {result}")
+    
 
     db_init.my_cursor.execute(create_table_query2)
     result = db_init.my_cursor.fetchall()
-    print(f"result from initing table 2 : {result}")
+    
 
 
     query3 = """
@@ -48,4 +48,4 @@ def init_table():
     db_init.my_cursor.execute(query3)
     db_init.mydb.commit()
     result = db_init.my_cursor.fetchall()
-    print("inserted [ " " ] into  table ")
+    

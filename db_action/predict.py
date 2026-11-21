@@ -1,5 +1,5 @@
 import db_action.init_mysql as db_init
-
+import random
 def find_word_match(w):
     regex = w+"%";
     query = """
@@ -36,4 +36,23 @@ def predict_next_word(prev_word , current_word):
     db_init.my_cursor.execute(query, (prev_id,))
     result1 = db_init.my_cursor.fetchall()
     return (dict(result1) if result else {None:None}) #type: ignore 
-        
+
+def predict_sentence(word1,word2):
+
+    sentence = ""
+    sentence += word1
+    sentence += " " 
+    sentence += word2 
+    sentence += " "
+# this here needs some bias toward 0 for better performance , need improve ment 
+    for i in range(50):
+        dict1 = predict_next_word(word1,word2)
+        n = len(dict1)
+        word= list(dict1.keys())[random.randint(0,n-1)]
+        sentence += word
+        sentence += " "
+        word1  = word2
+        word2 = word 
+
+    
+    return sentence

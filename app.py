@@ -55,5 +55,20 @@ def predict_next_words():
     return jsonify({"error":"nothing in json"}), 500
 
 
+@app.route('/think')
+def think():
+    return render_template('think.html') 
+@app.route('/predict_sentence', methods=["POST"])
+def predict_sentence():
+    data = request.get_json()
+    print(data)
+    word = data['word']
+    s = word.split()
+    print(s)
+    predicted_sentence = predict.predict_sentence(s[0],s[1])
+    return jsonify({ "sentence": predicted_sentence })
+
+
+
 if __name__ == "__main__":
     app.run(debug=True)

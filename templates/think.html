@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word to Sentence Generator</title>
+    <link rel="stylesheet" href="static/think_style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sentence Generator</h1>
+        <p>Enter a word below to get a sentence from the backend.</p>
+
+        <form id="wordForm">
+            <input 
+                type="text" 
+                id="wordInput" 
+                placeholder="Type a word (e.g., 'ephemeral')..." 
+                required 
+                autocomplete="off"
+            >
+            <button type="submit" id="submitBtn">Get Sentence</button>
+        </form>
+
+        <!-- Loading indicator -->
+        <div id="loading" class="hidden">Fetching sentence...</div>
+
+        <!-- Result display area -->
+        <div id="resultContainer" class="hidden">
+            <h3>Result:</h3>
+            <p id="sentenceOutput"></p>
+        </div>
+
+        <!-- Error display area -->
+        <div id="errorContainer" class="hidden"></div>
+    </div>
+
+    <script src="static/think_script.js"></script>
+</body>
+</html>

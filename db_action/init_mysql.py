@@ -5,8 +5,8 @@ from mysql.connector import Error
 
 config={
     'user'     : 'usr' ,
-    'password' : 'passwd' ,
-    'host'     : 'localhost/ip' ,
+    'password' : 'pswd' ,
+    'host'     : 'localhost/p' ,
     'database' : 'prediction_database'
 }
 

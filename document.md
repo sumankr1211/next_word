@@ -167,8 +167,8 @@ Create a database named `prediction_database` and update the credentials in `db_
 
 ```python
 config = {
-    'user': 'your_mysql_user',
-    'password': 'your_mysql_password',
+    'user': 'user',
+    'password': 'pswd',
     'host': 'localhost',
     'database': 'prediction_database'
 }

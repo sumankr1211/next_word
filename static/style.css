@@ -656,3 +656,41 @@ textarea::-webkit-scrollbar-thumb:hover {
     color: #071911;
     background-color: rgba(7, 25, 17, 0.14);
 }
+
+.app-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 0.25rem;
+}
+
+.nav-page-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.65rem 1.2rem;
+    background: linear-gradient(180deg, #232825 0%, var(--bg-elevated) 100%);
+    color: var(--text-primary);
+    border: 1px solid var(--accent-primary-border);
+    border-radius: var(--radius-md);
+    font-family: var(--font-sans);
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: var(--shadow-elevated);
+    transition:
+        background-color 0.16s ease,
+        color 0.16s ease,
+        border-color 0.16s ease,
+        transform 0.14s ease;
+}
+
+.nav-page-btn:hover {
+    background: var(--accent-primary-soft);
+    color: var(--accent-primary-hover);
+    border-color: var(--accent-primary);
+    transform: translateY(-2px);
+}
+
+.nav-page-btn:active {
+    transform: translateY(0);
+}

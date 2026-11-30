@@ -48,7 +48,7 @@ def predict_sentence(word1,word2):
     for i in range(50):
         dict1 = predict_next_word(word1,word2)
         n = len(dict1)
-        word= list(dict1.keys())[random.randint(0,n-1)]
+        word = list(dict1.keys())[random.randint(0, n - 1)] if n > 0 else " "
         sentence += word
         sentence += " "
         word1  = word2
